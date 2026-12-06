@@ -929,6 +929,7 @@ I enjoy building complete software systems—from networking and operating syste
 
 ### 🔬 Research Interests
 
+📊 Data Analysis •
 
 ---
 # 🤝 Connect With Me
