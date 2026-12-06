@@ -929,7 +929,7 @@ I enjoy building complete software systems—from networking and operating syste
 
 ### 🔬 Research Interests
 
-📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 
+📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity
 
 ---
 # 🤝 Connect With Me
