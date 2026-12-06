@@ -931,7 +931,7 @@ I enjoy building complete software systems—from networking and operating syste
 
 📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
-`Artificial Intelligence`
+`Artificial Intelligence` · `Machine Learning`
 
 ---
 # 🤝 Connect With Me
