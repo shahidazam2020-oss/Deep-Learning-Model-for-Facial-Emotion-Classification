@@ -1,342 +1,407 @@
-<p align="center">
-<a href="https://github.com/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification/stargazers">
-    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification?style=social&cacheSeconds=60" alt="GitHub Stars">
-  </a>
+```markdown
+<!-- ===================================================== -->
+<!--       DEEP LEARNING MODEL - PREMIUM README            -->
+<!--       FACIAL EMOTION CLASSIFICATION                   -->
+<!-- ===================================================== -->
 
-<a href="https://github.com/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification/forks">
-    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification?style=social&cacheSeconds=60" alt="GitHub Forks">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:0072FF&height=260&section=header&text=DEEP%20LEARNING%20MODEL&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FACIAL%20EMOTION%20CLASSIFICATION&descAlignY=58&descSize=19" width="100%">
+</p>
+
+<h1 align="center">🧠 Deep Learning Model for<br>Facial Emotion Classification</h1>
+
+<h3 align="center">
+CNN • VGG16 • ResNet50V2<br>
+Transfer Learning • Computer Vision • Artificial Intelligence
+</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Deep%20Learning-0072FF?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Domain-Computer%20Vision-8A2BE2?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Task-Image%20Classification-009688?style=for-the-badge">
+  <img src="https://img.shields.io/badge/AI-Facial%20Emotion-orange?style=for-the-badge">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="https://github.com/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification">
+    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification?style=social">
   </a>
- <a href="https://github.com/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification/commits">
-    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification?display_timestamp=committer&style=flat-square" alt="Last Commit">
+  <a href="https://github.com/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification/fork">
+    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification?style=social">
   </a>
+  <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification?style=flat-square&color=blue">
+  <img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification?style=flat-square&color=success">
+  <img src="https://img.shields.io/github/languages/top/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification?style=flat-square&color=yellow">
+</p>
+
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=shahidazam2020-oss.Deep-Learning-Model-for-Facial-Emotion-Classification&left_color=1e293b&right_color=0072ff">
+</p>
+
+<p align="center">
+  <a href="#-overview">Overview</a> •
+  <a href="#-features">Features</a> •
+  <a href="#-architecture">Architecture</a> •
+  <a href="#-models">Models</a> •
+  <a href="#-dataset">Dataset</a> •
+  <a href="#-evaluation">Evaluation</a> •
+  <a href="#-installation">Installation</a> •
+  <a href="#-connect-with-me">Contact</a>
 </p>
 
 ---
 
-# 🧠 Facial Emotion Classification Using Deep Learning
-<p align="center">
-    
-<img src="https://img.shields.io/badge/Deep%20Learning-Facial%20Emotion%20Recognition-blueviolet?style=for-the-badge">
-<img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python">
-<img src="https://img.shields.io/badge/TensorFlow-2.x-orange?style=for-the-badge&logo=tensorflow">
-<img src="https://img.shields.io/badge/Keras-Deep%20Learning-red?style=for-the-badge&logo=keras">
-<img src="https://img.shields.io/badge/Computer%20Vision-OpenCV-green?style=for-the-badge&logo=opencv">
-<img src="https://img.shields.io/badge/Interface-Gradio-yellow?style=for-the-badge">
+# 📑 Table of Contents
 
-</p>
-
-<p align="center">
-
-**A Deep Learning-based Facial Emotion Classification System using CNN, VGG16, and ResNet50V2 Transfer Learning**
-
-</p>
-
-<p align="center">
-
-<a href="#-overview">Overview</a> • <a href="#-features">Features</a> • <a href="#-architecture">Architecture</a> • <a href="#-models">Models</a> • <a href="https://github.com/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification/tree/master/test">Dataset</a> • <a href="#-results">Evaluation</a> • <a href="#-deployment">Deployment</a> • <a href="#-installation">Installation</a>
-
-</p>
+- [🌟 Overview](#-overview)
+- [✨ Features](#-features)
+- [🎯 Objectives](#-objectives)
+- [😊 Emotion Categories](#-emotion-categories)
+- [🏗️ Architecture](#️-architecture)
+- [🧠 Models](#-models)
+- [📊 Dataset](#-dataset)
+- [🧹 Preprocessing](#-preprocessing)
+- [🔄 Data Augmentation](#-data-augmentation)
+- [⚖️ Class Imbalance Handling](#️-class-imbalance-handling)
+- [⚙️ Training Strategy](#️-training-strategy)
+- [📊 Evaluation](#-evaluation)
+- [🌐 Deployment](#-deployment)
+- [🛠️ Technology Stack](#️-technology-stack)
+- [📁 Repository Structure](#-repository-structure)
+- [💻 Installation](#-installation)
+- [🚀 Execution](#-execution)
+- [🔬 Experimental Workflow](#-experimental-workflow)
+- [🔁 Reproducibility](#-reproducibility)
+- [⚠️ Limitations](#️-limitations)
+- [🚀 Future Improvements](#-future-improvements)
+- [📚 Learning Outcomes](#-learning-outcomes)
+- [🤝 Contributions](#-contributions)
+- [📜 License](#-license)
+- [👨‍💻 About the Author](#-about-the-author)
+- [🔗 Connect With Me](#-connect-with-me)
 
 ---
 
-## 📌 Project Overview
+# 🌟 Overview
 
-This project implements a **Deep Learning Facial Emotion Classification system** capable of classifying facial expressions into **seven emotion categories**.
+Facial Emotion Classification is an application of Artificial Intelligence and Computer Vision that focuses on identifying facial expressions through image analysis.
 
-The project explores multiple deep learning approaches, beginning with a custom **Convolutional Neural Network (CNN)** and progressing toward **Transfer Learning** using pretrained **VGG16** and **ResNet50V2** architectures.
+This project develops a Deep Learning-based classification system capable of recognizing seven different facial emotion categories.
 
-**The final workflow includes:**
+The project explores three deep learning approaches:
 
-* 🖼️ Facial image preprocessing
-* 🔄 Image augmentation
-* ⚖️ Class-weight balancing
-* 🧠 Custom CNN architecture
-* 🚀 VGG16 transfer learning
-* ⚡ ResNet50V2 transfer learning
-* 📊 Confusion matrix analysis
-* 📋 Classification reports
-* 📈 ROC curve analysis
-* 💾 Model checkpointing
-* 🧪 Model evaluation
-* 🌐 Gradio-based image prediction interface
+1. Custom Convolutional Neural Network (CNN).
+2. VGG16 Transfer Learning.
+3. ResNet50V2 Transfer Learning.
 
-**The trained ResNet50V2 model is also prepared for deployment, allowing users to upload an image and obtain a predicted facial emotion.**
+The complete workflow incorporates image preprocessing, data augmentation, class imbalance handling, model training, fine-tuning, performance evaluation, and interactive image prediction.
+
+### 🧠 Core Concept
+
+Transforming facial images into meaningful emotion classifications using deep learning architectures and computer vision techniques.
+
+## 📌 Project Information
+
+| Attribute | Description |
+|---|---|
+| Project | Facial Emotion Classification |
+| Domain | Artificial Intelligence |
+| Subdomain | Computer Vision |
+| Learning Approach | Deep Learning |
+| Task | Multi-Class Classification |
+| Emotion Classes | 7 |
+| Architecture 1 | Custom CNN |
+| Architecture 2 | VGG16 |
+| Architecture 3 | ResNet50V2 |
+| Framework | TensorFlow / Keras |
+| Interface | Gradio |
+| Language | Python |
+
+---
+
+# ✨ Features
+
+| Feature | Description |
+|---|---|
+| 🧠 Custom CNN | Custom convolutional neural network |
+| 🚀 VGG16 | Pretrained transfer learning |
+| ⚡ ResNet50V2 | Residual network transfer learning |
+| 🖼️ Image Processing | Facial image preprocessing |
+| 🔄 Data Augmentation | Image transformations |
+| ⚖️ Class Weighting | Class imbalance handling |
+| 🎯 Fine-Tuning | Pretrained model optimization |
+| 📉 Regularization | Dropout and L2 regularization |
+| 🛡️ Early Stopping | Training optimization |
+| 💾 Checkpointing | Saving selected model checkpoints |
+| 📊 Confusion Matrix | Classification error analysis |
+| 📈 ROC Analysis | Class-wise ROC and AUC |
+| 📋 Classification Report | Precision, Recall and F1-Score |
+| 🌐 Gradio | Interactive prediction interface |
 
 ---
 
 # 🎯 Objectives
 
-**The primary objectives of this project are to:**
-
-1. Develop a deep learning model for facial emotion classification.
-2. Compare different CNN-based architectures.
-3. Investigate the effectiveness of transfer learning.
-4. Apply image augmentation to improve model generalization.
-5. Address class imbalance through class weighting.
-6. Evaluate models using multiple classification metrics.
-7. Analyze prediction errors using confusion matrices.
-8. Examine class-wise ROC performance.
-9. Save trained models for later use.
-10. Build an interactive prediction interface using Gradio.
+- Develop a deep learning model for facial emotion classification.
+- Investigate different CNN architectures.
+- Compare custom CNN with pretrained architectures.
+- Explore transfer learning techniques.
+- Apply image preprocessing and augmentation.
+- Address class imbalance using class weighting.
+- Investigate model fine-tuning.
+- Evaluate models using multiple classification metrics.
+- Analyze classification errors.
+- Develop an interactive prediction interface.
 
 ---
 
-# 😊 Emotion Classes
+# 😊 Emotion Categories
 
-**The system classifies facial expressions into **7 emotion categories**:**
+The system recognizes seven emotion categories.
 
-| Class | Emotion      |
-| :---: | :----------- |
-|   😠  | **Angry**    |
-|   🤢  | **Disgust**  |
-|   😨  | **Fear**     |
-|   😄  | **Happy**    |
-|   😐  | **Neutral**  |
-|   😢  | **Sad**      |
-|   😲  | **Surprise** |
+| Label | Emotion | Description |
+|---|---|---|
+| 0 | 😠 Angry | Anger-related facial expression |
+| 1 | 🤢 Disgust | Disgust-related facial expression |
+| 2 | 😨 Fear | Fear-related facial expression |
+| 3 | 😄 Happy | Happiness-related facial expression |
+| 4 | 😐 Neutral | Neutral facial expression |
+| 5 | 😢 Sad | Sadness-related facial expression |
+| 6 | 😲 Surprise | Surprise-related facial expression |
 
 ### Label Mapping
 
-```text
-0 → Angry
-1 → Disgust
-2 → Fear
-3 → Happy
-4 → Neutral
-5 → Sad
-6 → Surprise
-```
-
----
-  
-# 🏗️ Project Architecture
-
-```text
-                    ┌─────────────────────────┐
-                    │     Facial Images       │
-                    │      Train / Test       │
-                    └────────────┬────────────┘
-                                 │
-                                 ▼
-                    ┌─────────────────────────┐
-                    │   Image Preprocessing   │
-                    │  Resize + Normalization │
-                    └────────────┬────────────┘
-                                 │
-                                 ▼
-                    ┌─────────────────────────┐
-                    │   Data Augmentation     │
-                    │ Rotation / Zoom / Shift │
-                    │    Horizontal Flip      │
-                    └────────────┬────────────┘
-                                 │
-                                 ▼
-                    ┌─────────────────────────┐
-                    │    Class Balancing      │
-                    │      Class Weights      │
-                    └────────────┬────────────┘
-                                 │
-                  ┌──────────────┼──────────────┐
-                  │              │              │
-                  ▼              ▼              ▼
-             ┌────────┐    ┌─────────┐    ┌────────────┐
-             │  CNN   │    │ VGG16   │    │ ResNet50V2 │
-             └────┬───┘    └────┬────┘    └─────┬──────┘
-                  │              │              │
-                  └──────────────┼──────────────┘
-                                 │
-                                 ▼
-                    ┌─────────────────────────┐
-                    │       Evaluation        │
-                    │ Accuracy / Confusion    │
-                    │ Matrix / Classification │
-                    │ Report / ROC Analysis   │
-                    └────────────┬────────────┘
-                                 │
-                                 ▼
-                    ┌─────────────────────────┐
-                    │   Trained Model (.keras)│
-                    └────────────┬────────────┘
-                                 │
-                                 ▼
-                    ┌─────────────────────────┐
-                    │    Gradio Interface     │
-                    │    Upload Image →       │
-                    │    Emotion Prediction   │
-                    └─────────────────────────┘
-
+```python
+emotion_labels = {
+    0: "Angry",
+    1: "Disgust",
+    2: "Fear",
+    3: "Happy",
+    4: "Neutral",
+    5: "Sad",
+    6: "Surprise"
+}
 ```
 
 ---
 
-# 🔬 Deep Learning Models
+# 🏗️ Architecture
 
-**The notebook experiments with three major approaches.**
+The project follows a structured deep learning workflow.
 
-## 1️⃣ Custom CNN
+```mermaid
+flowchart TD
 
-**The project first develops a custom convolutional neural network containing multiple convolutional blocks.**
+    A["🖼️ Facial Image Dataset"]
+    B["🧹 Image Preprocessing"]
+    C["🔄 Data Augmentation"]
+    D["⚖️ Class Weight Calculation"]
+    E["🧠 Deep Learning Models"]
 
-**The architecture includes:**
+    F["Custom CNN"]
+    G["VGG16 Transfer Learning"]
+    H["ResNet50V2 Transfer Learning"]
 
-* `Conv2D`
-* ReLU activation
-* Batch Normalization
-* Max Pooling
-* Dropout
-* L2 regularization
-* Fully connected layers
-* Softmax output layer
+    I["⚙️ Model Training"]
+    J["📊 Model Evaluation"]
+    K["📈 Performance Analysis"]
+    L["💾 Model Saving"]
+    M["🌐 Gradio Interface"]
+    N["😊 Emotion Prediction"]
 
-**The CNN processes facial images at **48 × 48** resolution with a grayscale input configuration.**
+    A --> B --> C --> D --> E
 
-```text
-Input Image
-     │
-     ▼
-Conv2D 32
-     │
-     ▼
-Conv2D 64
-     │
-     ▼
-Batch Normalization
-     │
-     ▼
-Max Pooling
-     │
-     ▼
-Dropout
-     │
-     ▼
-Conv2D 128
-     │
-     ▼
-Conv2D 256
-     │
-     ▼
-Batch Normalization
-     │
-     ▼
-Max Pooling
-     │
-     ▼
-Conv2D 512
-     │
-     ▼
-Classification
+    E --> F
+    E --> G
+    E --> H
+
+    F --> I
+    G --> I
+    H --> I
+
+    I --> J --> K --> L --> M --> N
 ```
 
 ---
 
-# 🚀 2️⃣ VGG16 Transfer Learning
+# 🧠 Models
 
-**The second major approach uses **VGG16 pretrained on ImageNet**.**
+## 1. Custom Convolutional Neural Network (CNN)
 
-**Images are resized to:**
+The first approach implements a custom CNN to learn facial expression features directly from image data.
 
-```text
-224 × 224 × 3
+### Configuration
+
+| Parameter | Configuration |
+|---|---|
+| Input Resolution | 48 × 48 |
+| Input Channels | 1 |
+| Architecture | Custom CNN |
+| Activation | ReLU |
+| Output Activation | Softmax |
+| Classes | 7 |
+
+### CNN Workflow
+
+```mermaid
+flowchart TD
+
+    A["Input Image 48×48×1"]
+    B["Conv2D - 32 Filters"]
+    C["Conv2D - 64 Filters"]
+    D["Batch Normalization"]
+    E["Max Pooling"]
+    F["Dropout"]
+    G["Conv2D - 128 Filters"]
+    H["Conv2D - 256 Filters"]
+    I["Batch Normalization"]
+    J["Max Pooling"]
+    K["Conv2D - 512 Filters"]
+    L["Classification Layers"]
+    M["Softmax - 7 Emotions"]
+
+    A --> B --> C --> D --> E --> F
+    F --> G --> H --> I --> J --> K --> L --> M
 ```
 
-**The pretrained VGG16 convolutional base is used as a feature extractor, with selected layers made trainable for fine-tuning.**
+### Main Components
 
-### Custom Classification Head
-
-```text
-VGG16
-  │
-  ▼
-Flatten
-  │
-  ▼
-Dense 1024 + ReLU
-  │
-  ▼
-Dropout 0.5
-  │
-  ▼
-Dense 512 + ReLU
-  │
-  ▼
-Dropout 0.5
-  │
-  ▼
-Dense 7 + Softmax
-```
-
-**The model uses:**
-
-* ImageNet pretrained weights
-* Fine-tuning
-* Adam optimizer
-* Categorical cross-entropy
-* Dropout regularization
-* Class weighting
+- Conv2D layers.
+- ReLU activation.
+- Batch Normalization.
+- Max Pooling.
+- Dropout.
+- L2 Regularization.
+- Fully Connected Layers.
+- Softmax Classification.
 
 ---
 
-# ⚡ 3️⃣ ResNet50V2 Transfer Learning
+## 2. VGG16 Transfer Learning
 
-**The project also implements **ResNet50V2** using ImageNet pretrained weights.**
+The second approach utilizes the pretrained VGG16 architecture with ImageNet weights.
 
-**The model is partially fine-tuned by freezing earlier layers and allowing the final portion of the network to train.**
+The pretrained convolutional base extracts visual features, while additional classification layers adapt the model to facial emotion classification.
 
-### ResNet50V2 Architecture
+### Configuration
 
-```text
-Input Image
-     │
-     ▼
-ResNet50V2
-     │
-     ▼
-Dropout 0.25
-     │
-     ▼
-Batch Normalization
-     │
-     ▼
-Flatten
-     │
-     ▼
-Dense 64 + ReLU
-     │
-     ▼
-Batch Normalization
-     │
-     ▼
-Dropout 0.5
-     │
-     ▼
-Dense 7 + Softmax
-     │
-     ▼
-Emotion Prediction
+| Parameter | Configuration |
+|---|---|
+| Architecture | VGG16 |
+| Pretrained Weights | ImageNet |
+| Input Resolution | 224 × 224 |
+| Input Channels | 3 |
+| Learning Approach | Transfer Learning |
+| Fine-Tuning | Selected Layers |
+| Optimizer | Adam |
+| Loss | Categorical Cross-Entropy |
+| Classes | 7 |
+
+### Architecture
+
+```mermaid
+flowchart TD
+
+    A["Input Image 224×224×3"]
+    B["Pretrained VGG16"]
+    C["Feature Extraction"]
+    D["Flatten"]
+    E["Dense 1024 + ReLU"]
+    F["Dropout 0.5"]
+    G["Dense 512 + ReLU"]
+    H["Dropout 0.5"]
+    I["Dense 7 + Softmax"]
+
+    A --> B --> C --> D --> E --> F --> G --> H --> I
 ```
 
-**The notebook saves the trained model as:**
+### Techniques
+
+- ImageNet pretrained weights.
+- Transfer learning.
+- Fine-tuning.
+- Adam optimizer.
+- Categorical cross-entropy.
+- Dropout regularization.
+- Class weighting.
+
+---
+
+## 3. ResNet50V2 Transfer Learning
+
+The third approach utilizes ResNet50V2 with pretrained ImageNet weights.
+
+ResNet50V2 employs residual connections that support deeper neural network architectures.
+
+### Configuration
+
+| Parameter | Configuration |
+|---|---|
+| Architecture | ResNet50V2 |
+| Pretrained Weights | ImageNet |
+| Input Resolution | 224 × 224 |
+| Input Channels | 3 |
+| Learning Approach | Transfer Learning |
+| Fine-Tuning | Partial |
+| Optimizer | Adam |
+| Output Activation | Softmax |
+| Classes | 7 |
+
+### Architecture
+
+```mermaid
+flowchart TD
+
+    A["Input Image 224×224×3"]
+    B["Pretrained ResNet50V2"]
+    C["Feature Extraction"]
+    D["Dropout"]
+    E["Batch Normalization"]
+    F["Flatten"]
+    G["Dense 64 + ReLU"]
+    H["Batch Normalization"]
+    I["Dropout"]
+    J["Dense 7 + Softmax"]
+    K["Emotion Prediction"]
+
+    A --> B --> C --> D --> E --> F
+    F --> G --> H --> I --> J --> K
+```
+
+### Generated Model Artifacts
+
+The notebook includes model-saving configurations for:
 
 ```text
 ResNet50_Transfer_Learning.keras
-```
 
-and also creates:
-
-```text
 Resnet_model_version_2.keras
 ```
 
+These are generated model outputs, not necessarily files included in the repository.
+
 ---
 
-# 🗂️ Dataset Structure
+# 📊 Dataset
 
-**The repository contains separate **training** and **testing** directories.**
+The project uses facial emotion images organized into training and testing directories.
+
+### Dataset Organization
 
 ```text
-📦 Project
+Dataset/
 │
-├── 📁 train/
+├── train/
 │   ├── angry/
 │   ├── disgust/
 │   ├── fear/
@@ -345,325 +410,290 @@ Resnet_model_version_2.keras
 │   ├── sad/
 │   └── surprise/
 │
-├── 📁 test/
-│   ├── angry/
-│   ├── disgust/
-│   ├── fear/
-│   ├── happy/
-│   ├── neutral/
-│   ├── sad/
-│   └── surprise/
-│
-├── 📓 Deep Learning Model for Facial Emotion Classification.ipynb
-└── 📄 README.md
+└── test/
+    ├── angry/
+    ├── disgust/
+    ├── fear/
+    ├── happy/
+    ├── neutral/
+    ├── sad/
+    └── surprise/
 ```
 
-**The notebook uses directory-based image loading with Keras `ImageDataGenerator`.**
+### Dataset Information
+
+| Property | Description |
+|---|---|
+| Data Type | Facial Images |
+| Training Directory | `train/` |
+| Testing Directory | `test/` |
+| Classification | Multi-Class |
+| Number of Classes | 7 |
+| Loading Method | Keras ImageDataGenerator |
+| Organization | Class-Based Folders |
 
 ---
 
-# 🧹 Data Preprocessing
+# 🧹 Preprocessing
 
-**The project performs several preprocessing operations before model training.**
+Image preprocessing prepares facial images for deep learning.
 
-### Image Resizing
+### Image Dimensions
 
-**For the custom CNN:**
+| Model | Resolution | Channels |
+|---|---|---|
+| Custom CNN | 48 × 48 | 1 |
+| VGG16 | 224 × 224 | 3 |
+| ResNet50V2 | 224 × 224 | 3 |
 
-```text
-48 × 48
-```
+### Normalization
 
-*For transfer-learning models:*
-
-```text
-224 × 224
-```
-
-### Pixel Normalization
-
-**Pixel values are rescaled from:**
+Original pixel values:
 
 ```text
 0–255
 ```
 
-to:
+Normalized values:
 
 ```text
 0–1
 ```
 
-using:
+Implementation:
 
 ```python
 rescale = 1 / 255.
 ```
 
+### Objectives
+
+- Standardize image dimensions.
+- Normalize pixel values.
+- Prepare images for neural networks.
+- Improve data consistency.
+
 ---
 
 # 🔄 Data Augmentation
 
-**Training images are augmented using transformations such as:**
+The project applies image transformations to increase training diversity.
 
-| Augmentation    | Configuration |
-| --------------- | ------------- |
-| Rotation        | ±10°          |
-| Zoom            | 0.2           |
-| Width Shift     | 0.1           |
-| Height Shift    | 0.1           |
-| Horizontal Flip | Enabled       |
-| Fill Mode       | Nearest       |
+| Transformation | Configuration |
+|---|---|
+| Rotation | ±10° |
+| Zoom | 0.2 |
+| Width Shift | 0.1 |
+| Height Shift | 0.1 |
+| Horizontal Flip | Enabled |
+| Fill Mode | Nearest |
 
-**The purpose is to expose the model to variations in facial appearance and reduce dependence on exact training-image configurations.**
+### Benefits
+
+- Introduces image variations.
+- Helps reduce overfitting.
+- Improves training diversity.
+- Supports generalization.
 
 ---
 
 # ⚖️ Class Imbalance Handling
 
-**The notebook calculates **balanced class weights** using:**
+The project calculates balanced class weights to account for differences in training image distribution.
+
+### Implementation
 
 ```python
-compute_class_weight(
-    class_weight='balanced'
+from sklearn.utils.class_weight import compute_class_weight
+
+class_weights = compute_class_weight(
+    class_weight='balanced',
+    classes=classes,
+    y=train_generator.classes
+)
+
+class_weights_dict = dict(
+    enumerate(class_weights)
 )
 ```
 
-*The resulting weights are supplied during model training:*
+### Training Integration
 
 ```python
-class_weight=class_weights_dict
-```
-
-**This gives the training process a mechanism to account for differences in the number of images available for each emotion class.**
-
----
-
-# 🧪 Training Strategy
-
-**The project uses several training techniques to improve model training and generalization.**
-
-### Training Components
-
-```text
-✔ Image Augmentation
-✔ Class Weighting
-✔ Transfer Learning
-✔ Fine-Tuning
-✔ Dropout
-✔ Batch Normalization
-✔ L2 Regularization
-✔ Early Stopping
-✔ Learning Rate Reduction
-✔ Model Checkpointing
-✔ Training Log Generation
+model.fit(
+    train_generator,
+    class_weight=class_weights_dict
+)
 ```
 
 ---
 
-# 🛡️ Training Callbacks
+# ⚙️ Training Strategy
 
-*The transfer-learning experiments use callbacks including:*
+| Technique | Purpose |
+|---|---|
+| Image Augmentation | Increase training diversity |
+| Class Weighting | Address class imbalance |
+| Transfer Learning | Utilize pretrained features |
+| Fine-Tuning | Adapt pretrained architectures |
+| Dropout | Reduce overfitting |
+| Batch Normalization | Normalize activations |
+| L2 Regularization | Penalize large weights |
+| Early Stopping | Stop when improvement stalls |
+| Learning Rate Reduction | Optimize learning rate |
+| Model Checkpointing | Save selected models |
+| CSV Logging | Record training history |
 
-### 💾 ModelCheckpoint
+### Training Callbacks
 
-*Saves the best-performing model according to validation loss.*
+**ModelCheckpoint:** Saves selected model checkpoints.
 
-### ⏹️ EarlyStopping
+**EarlyStopping:** Stops training when validation performance stops improving.
 
-*Stops training when monitored validation performance does not improve according to the configured patience.*
+**ReduceLROnPlateau:** Reduces the learning rate when improvement stalls.
 
-### 📉 ReduceLROnPlateau
-
-*Reduces the learning rate when validation performance stops improving.*
-
-### 📋 CSVLogger
-
-**Stores training information in a log file.**
-
----
-
-# 📊 Model Evaluation
-
-*The project does not rely exclusively on accuracy.*
-
-*Multiple evaluation techniques are implemented:*
-
-### 📈 Accuracy
-
-*Measures the proportion of correctly classified samples.*
-
-### 📋 Classification Report
-
-**The notebook generates class-level:**
-
-* Precision
-* Recall
-* F1-score
-* Support
-
-### 🔲 Confusion Matrix
-
-**The confusion matrix provides a class-by-class view of:**
-
-```text
-Actual Emotion
-      ↓
-Predicted Emotion
-```
-
-**This helps identify which emotions are frequently confused by the model.**
-
-### 📈 ROC Analysis
-
-**The project also calculates ROC curves and AUC values for the seven emotion classes.**
+**CSVLogger:** Records training information.
 
 ---
 
-# 🔍 Evaluation Workflow
+# 📊 Evaluation
 
-```text
-                    Trained Model
-                         │
-                         ▼
-                  Test Dataset
-                         │
-              ┌──────────┼──────────┐
-              │          │          │
-              ▼          ▼          ▼
-          Accuracy   Confusion   Classification
-                      Matrix       Report
-              │          │          │
-              └──────────┼──────────┘
-                         │
-                         ▼
-                    ROC Analysis
+The project uses multiple classification metrics to investigate model performance.
+
+| Metric | Purpose |
+|---|---|
+| Accuracy | Overall classification correctness |
+| Precision | Correctness of positive predictions |
+| Recall | Identification of actual class instances |
+| F1-Score | Balance between precision and recall |
+| Confusion Matrix | Class-wise prediction analysis |
+| ROC Curve | Classification discrimination |
+| AUC | Area under the ROC curve |
+
+### Evaluation Workflow
+
+```mermaid
+flowchart TD
+
+    A["🧠 Trained Model"]
+    B["📊 Evaluation Dataset"]
+    C["🎯 Predictions"]
+    D["Accuracy"]
+    E["Classification Report"]
+    F["Confusion Matrix"]
+    G["ROC Curves"]
+    H["🏆 Performance Analysis"]
+
+    A --> B --> C
+
+    C --> D
+    C --> E
+    C --> F
+    C --> G
+
+    D --> H
+    E --> H
+    F --> H
+    G --> H
 ```
 
----
+### Evaluation Dashboard
 
-# 🧠 Model Development Journey
+| Evaluation Component | Status |
+|---|---|
+| Training Accuracy | Documented |
+| Validation/Test Accuracy | Documented |
+| Precision | Documented |
+| Recall | Documented |
+| F1-Score | Documented |
+| Confusion Matrix | Documented |
+| Classification Report | Documented |
+| ROC Curve | Documented |
+| AUC | Documented |
 
-**The notebook follows an incremental deep learning workflow:**
-
-```text
-                    Facial Emotion Dataset
-                              │
-                              ▼
-                     Custom CNN Model
-                              │
-                              ▼
-                      Model Evaluation
-                              │
-                              ▼
-                     Data Augmentation
-                              │
-                              ▼
-                      VGG16 Transfer
-                              │
-                              ▼
-                       VGG Evaluation
-                              │
-                              ▼
-                    ResNet50V2 Transfer
-                              │
-                              ▼
-                  Fine-Tuning + Evaluation
-                              │
-                              ▼
-                    Saved Keras Model
-                              │
-                              ▼
-                    Gradio Deployment
-```
+*Actual numerical results should be inserted from the executed notebook. No performance values are fabricated here.*
 
 ---
 
 # 🌐 Deployment
 
-*The project includes an interactive **Gradio** prediction workflow.*
-
-*The saved ResNet50V2 model is loaded and used for inference.*
+The project includes an interactive prediction workflow using Gradio.
 
 ### Prediction Pipeline
 
-```text
-          📷 User Image
-                │
-                ▼
-        Image Preprocessing
-                │
-                ▼
-          Resize 224×224
-                │
-                ▼
-        Normalize Pixel Values
-                │
-                ▼
-          ResNet50V2 Model
-                │
-                ▼
-        Softmax Probabilities
-                │
-                ▼
-       Highest Probability Class
-                │
-                ▼
-       😊 Emotion Prediction
+```mermaid
+flowchart TD
+
+    A["📷 Upload Facial Image"]
+    B["🧹 Image Preprocessing"]
+    C["📐 Resize Image"]
+    D["🔢 Normalization"]
+    E["⚡ ResNet50V2"]
+    F["📊 Softmax Probabilities"]
+    G["🎯 Highest Probability"]
+    H["😊 Predicted Emotion"]
+
+    A --> B --> C --> D --> E --> F --> G --> H
 ```
 
-**The deployment code maps the model's numerical output back to the corresponding emotion label.**
+### Prediction Process
 
----
-
-# 🖥️ Gradio Interface
-
-**The notebook prepares a Gradio-based interface where a user can upload an image.**
-
-```text
-┌─────────────────────────────────────────────┐
-│          🧠 FACIAL EMOTION AI              │
-├─────────────────────────────────────────────┤
-│                                             │
-│        📷 Upload Facial Image               │
-│                                             │
-│              [ Upload ]                     │
-│                                             │
-│                 ↓                           │
-│                                             │
-│        🤖 Deep Learning Model               │
-│                                             │
-│                 ↓                           │
-│                                             │
-│       🎯 Predicted Emotion                  │
-│                                             │
-└─────────────────────────────────────────────┘
-```
+1. Upload a facial image.
+2. Preprocess the image.
+3. Resize the image.
+4. Normalize pixel values.
+5. Pass the image to the trained model.
+6. Generate emotion probabilities.
+7. Display the predicted emotion.
 
 ---
 
 # 🛠️ Technology Stack
 
-| Technology      | Purpose                       |
-| --------------- | ----------------------------- |
-| 🐍 Python       | Programming Language          |
-| 🧠 TensorFlow   | Deep Learning Framework       |
-| 🔥 Keras        | Neural Network Development    |
-| 👁️ OpenCV      | Computer Vision               |
-| 🖼️ PIL         | Image Processing              |
-| 📊 NumPy        | Numerical Computing           |
-| 🐼 Pandas       | Data Processing               |
-| 📈 Matplotlib   | Visualization                 |
-| 🎨 Seaborn      | Statistical Visualization     |
-| 🤗 Gradio       | Interactive Deployment        |
-| ☁️ Google Colab | Model Development Environment |
+### Programming and Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv,vscode,github">
+</p>
+
+### Libraries and Frameworks
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming |
+| TensorFlow | Deep Learning |
+| Keras | Neural Networks |
+| OpenCV | Computer Vision |
+| NumPy | Numerical Computation |
+| Pandas | Data Processing |
+| Matplotlib | Visualization |
+| Seaborn | Statistical Visualization |
+| Scikit-learn | Machine Learning Utilities |
+| Pillow | Image Processing |
+| Gradio | Interactive Interface |
+| Jupyter | Notebook Development |
+| Google Colab | Cloud Development |
+
+### Technology Badges
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+</p>
 
 ---
 
 # 📁 Repository Structure
 
 ```text
-📦 Facial-Emotion-Classification
+Deep-Learning-Model-for-Facial-Emotion-Classification/
 │
 ├── 📁 train/
 │   ├── angry/
@@ -685,316 +715,419 @@ Predicted Emotion
 │
 ├── 📓 Deep Learning Model for Facial Emotion Classification.ipynb
 │
-├── 🧠 ResNet50_Transfer_Learning.keras
-│
-├── 🧠 Resnet_model_version_2.keras
-│
-└── 📄 README.md
+└── 📘 README.md
 ```
 
-> ****Note:** Keep the actual repository structure synchronized with the files you have uploaded to GitHub. The model files above are included in the README structure only if they are present in your repository.**
+| Resource | Description |
+|---|---|
+| `train/` | Training dataset |
+| `test/` | Testing dataset |
+| `.ipynb` | Deep learning implementation |
+| `README.md` | Project documentation |
 
 ---
 
-# 🚀 Installation
+# 💻 Installation
 
-**Clone the repository:**
-
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-```
-
-Move into the project directory:
+### 1. Clone Repository
 
 ```bash
-cd YOUR-REPOSITORY
+git clone https://github.com/shahidazam2020-oss/Deep-Learning-Model-for-Facial-Emotion-Classification.git
 ```
 
-**Install the required libraries:**
+### 2. Navigate to Directory
 
 ```bash
-pip install tensorflow
-pip install numpy pandas matplotlib seaborn
-pip install opencv-python pillow
-pip install scikit-learn
-pip install gradio
+cd Deep-Learning-Model-for-Facial-Emotion-Classification
 ```
+
+### 3. Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate Environment
+
+**Windows**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS**
+
+```bash
+source venv/bin/activate
+```
+
+### 5. Upgrade pip
+
+```bash
+python -m pip install --upgrade pip
+```
+
+### 6. Install Dependencies
+
+```bash
+pip install tensorflow numpy pandas matplotlib seaborn
+```
+
+```bash
+pip install opencv-python pillow scikit-learn
+```
+
+```bash
+pip install gradio jupyter notebook
+```
+
+*Note: Install versions compatible with your Python version and operating system.*
 
 ---
 
-# ▶️ Running the Project
+# 🚀 Execution
 
-### Option 1 — Google Colab
+### Option 1: Google Colab
 
-**Upload the notebook to Google Colab and make sure the dataset directories are available at the paths expected by the notebook.**
+1. Open Google Colab.
+2. Upload the project notebook.
+3. Make the training and testing directories available.
+4. Verify dataset paths.
+5. Execute notebook cells sequentially.
 
-**The notebook currently uses paths such as:**
+### Option 2: Local Jupyter Notebook
+
+Launch Jupyter:
+
+```bash
+jupyter notebook
+```
+
+Open:
 
 ```text
+Deep Learning Model for Facial Emotion Classification.ipynb
+```
+
+### Dataset Paths
+
+The notebook includes Google Colab-style paths:
+
+```python
 /content/train
+
 /content/test
 ```
 
-**Run the notebook cells sequentially.**
+Update these paths when executing the notebook locally.
 
 ---
 
-### Option 2 — Local Environment
+# 🔬 Experimental Workflow
 
-**Place the dataset folders in the project directory:**
+```mermaid
+flowchart TD
 
-```text
-project/
-├── train/
-├── test/
-└── notebook.ipynb
-```
+    A["😊 Facial Emotion Dataset"]
+    B["🧹 Image Preprocessing"]
+    C["🔄 Data Augmentation"]
+    D["⚖️ Class Weighting"]
 
-**Then update the dataset paths in the notebook if required.**
+    E["🧠 Custom CNN"]
+    F["🚀 VGG16"]
+    G["⚡ ResNet50V2"]
 
----
+    H["📊 Model Evaluation"]
+    I["🔍 Performance Analysis"]
+    J["💾 Model Saving"]
+    K["🌐 Gradio Prediction"]
 
-# 🔬 Experimental Components
+    A --> B --> C --> D
 
-**The notebook demonstrates several important deep learning concepts:**
+    D --> E
+    D --> F
+    D --> G
 
-```text
-                    ┌─────────────────────┐
-                    │ Facial Image Data   │
-                    └──────────┬──────────┘
-                               │
-             ┌─────────────────┼─────────────────┐
-             ▼                 ▼                 ▼
-       Preprocessing     Augmentation      Class Weighting
-             │                 │                 │
-             └─────────────────┼─────────────────┘
-                               ▼
-                     ┌─────────────────┐
-                     │ Deep Learning   │
-                     │ Model Training  │
-                     └────────┬────────┘
-                              │
-                ┌─────────────┼─────────────┐
-                ▼             ▼             ▼
-               CNN          VGG16       ResNet50V2
-                │             │             │
-                └─────────────┼─────────────┘
-                              ▼
-                        Evaluation
-                              │
-                              ▼
-                         Deployment
+    E --> H
+    F --> H
+    G --> H
+
+    H --> I --> J --> K
 ```
 
 ---
 
-# 💡 Key Learning Outcomes
+# 🔁 Reproducibility
 
-**This project demonstrates practical experience with:**
+Reproducibility is important when developing and evaluating deep learning models.
 
-* Convolutional Neural Networks
-* Transfer Learning
-* Image Classification
-* Fine-Tuning pretrained networks
-* TensorFlow/Keras
-* Image augmentation
-* Class imbalance handling
-* Model regularization
-* Model checkpointing
-* Early stopping
-* Learning-rate scheduling
-* Classification metrics
-* Confusion matrix interpretation
-* ROC/AUC analysis
-* Model serialization
-* Interactive AI deployment
+### Considerations
 
----
+- Maintain consistent dataset organization.
+- Use compatible library versions.
+- Preserve preprocessing configurations.
+- Apply consistent image dimensions.
+- Document model configurations.
+- Record training parameters.
+- Preserve random seeds where applicable.
+- Maintain independent testing data.
+- Save selected model checkpoints.
+- Record evaluation metrics.
 
-# 📌 Important Implementation Details
-
-### Custom CNN
-
-```text
-Input → 48×48×1
-```
-
-### Transfer Learning Models
-
-```text
-Input → 224×224×3
-```
-
-### Number of Classes
-
-```text
-7
-```
-
-### Output Activation
-
-```text
-Softmax
-```
-
-### Loss Function
-
-```text
-Categorical Cross-Entropy
-```
-
-### Main Optimizers
-
-```text
-Adam
-```
-
----
-
-# 📊 Evaluation Dashboard
-
-| Evaluation Component     | Implemented |
-| :----------------------- | :---------: |
-| Training Accuracy        |      ✅      |
-| Test/Validation Accuracy |      ✅      |
-| Precision                |      ✅      |
-| Recall                   |      ✅      |
-| F1-Score                 |      ✅      |
-| Confusion Matrix         |      ✅      |
-| Classification Report    |      ✅      |
-| ROC Curve                |      ✅      |
-| AUC                      |      ✅      |
-| Class Weighting          |      ✅      |
-| Data Augmentation        |      ✅      |
-| Model Checkpointing      |      ✅      |
-
----
-
-# 🎯 Project Highlights
-
-<p align="center">
-
-|         🧠 Models        | 😊 Classes |    🖼️ Input    | 🚀 Deployment |
-| :----------------------: | :--------: | :-------------: | :-----------: |
-| CNN • VGG16 • ResNet50V2 |      7     | 48×48 / 224×224 |     Gradio    |
-
-</p>
-
----
-
-# 🔮 Future Improvements
-
-**Potential future extensions include:**
-
-* Real-time webcam emotion recognition
-* Face detection before emotion classification
-* More extensive hyperparameter optimization
-* Cross-validation experiments
-* Additional pretrained architectures
-* Ensemble learning
-* Model explainability using Grad-CAM
-* Confidence-score visualization
-* Improved handling of minority emotion classes
-* Mobile or web application deployment
-* API-based inference
-* Model quantization for lightweight deployment
+**Important:** The notebook uses Google Colab-specific paths and model-storage configurations. These may require modification for local execution. An independent test set should remain untouched during model development for rigorous final evaluation.
 
 ---
 
 # ⚠️ Limitations
 
-The notebook represents an experimental deep learning workflow and includes multiple model configurations.
-
-Some implementation choices are environment-specific, particularly the Google Colab paths and Google Drive model-storage paths.
-
-The test directory is used as validation/evaluation data in parts of the notebook, so users should distinguish between **validation during model development** and a completely independent **held-out test set** when reporting final experimental results.
-
----
-
-# 👨‍💻 About Me
-## Shahid Azam
-
-**MS Computer Science Student**
-**Specialization in Artificial Intelligence**
-
-Institute of Management Sciences, Peshawar, Pakistan
-
-I enjoy building complete software systems—from networking and operating system concepts to backend architecture, machine learning, and distributed systems.
-
-- 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
-- 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
-- 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
-- 📬 **Contact:** shahidazam2020@gmail.com
-- <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
-
-### 🔬 Research Interests
-
-📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
-
-`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Healthcare AI`  · `Predictive Modeling` · `Explainable AI` · `Natural Language Processing` · `Large Language Models`
-
----
-# 🤝 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/shahidazam2020-oss">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:shahidazam2020@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</p>
+| Limitation | Description |
+|---|---|
+| Dataset Dependency | Performance depends on available training data |
+| Class Distribution | Some classes may have fewer images |
+| Generalization | Real-world performance requires further evaluation |
+| Interpretability | Additional explainability methods could improve transparency |
+| Validation | Independent validation and testing are important |
+| Computational Requirements | Transfer learning requires suitable resources |
+| Expression Complexity | Facial expressions do not necessarily represent internal emotional states |
 
 ---
 
-# ⭐ Repository
+# 🚀 Future Improvements
 
-**If you find this project useful for learning or experimentation, consider giving the repository a ⭐.**
+- [ ] 🎥 Real-time webcam emotion classification.
+- [ ] 👁️ Facial detection integration.
+- [ ] ⚡ Additional pretrained architectures.
+- [ ] 🧠 Ensemble deep learning models.
+- [ ] 🔍 Grad-CAM explainability.
+- [ ] 📊 Confidence score visualization.
+- [ ] ⚖️ Advanced class imbalance handling.
+- [ ] 🔄 Cross-validation experiments.
+- [ ] 📱 Mobile application integration.
+- [ ] 🌐 API-based deployment.
+- [ ] ⚙️ Model quantization.
+- [ ] 🚀 Lightweight inference optimization.
 
-<p align="center">
+### Development Roadmap
 
-**⭐ Star this repository • 🍴 Fork it • 🧠 Explore the code • 🚀 Build something new**
+```mermaid
+flowchart LR
 
-</p>
+    A["Current Model"]
+    B["Advanced Architectures"]
+    C["Explainable AI"]
+    D["Real-Time Webcam"]
+    E["API Integration"]
+    F["Mobile Deployment"]
+
+    A --> B --> C --> D --> E --> F
+```
+
+*These are proposed improvements, not completed features.*
+
+---
+
+# 📚 Learning Outcomes
+
+### 🧠 Deep Learning
+
+- Convolutional Neural Networks.
+- Transfer Learning.
+- VGG16.
+- ResNet50V2.
+- Fine-Tuning.
+- Neural Network Regularization.
+
+### 🖼️ Computer Vision
+
+- Facial Image Processing.
+- Image Resizing.
+- Image Normalization.
+- Data Augmentation.
+- Multi-Class Classification.
+
+### 📊 Model Evaluation
+
+- Accuracy.
+- Precision.
+- Recall.
+- F1-Score.
+- Confusion Matrix.
+- ROC Curve.
+- AUC Analysis.
+
+### ⚙️ Optimization
+
+- Early Stopping.
+- Learning Rate Scheduling.
+- Model Checkpointing.
+- Class Weighting.
+- Dropout.
+- Batch Normalization.
+
+### 🌐 Deployment
+
+- Model Serialization.
+- Gradio Interface.
+- Image-Based Inference.
+- Prediction Pipelines.
+
+---
+
+# 🤝 Contributions
+
+Contributions, suggestions, and constructive feedback are welcome.
+
+### How to Contribute
+
+1. 🍴 Fork this repository.
+2. 📥 Clone your fork.
+3. 🌿 Create a new branch.
+4. 💻 Implement improvements.
+5. 📝 Commit your changes.
+6. 📤 Submit a Pull Request.
+
+### Git Commands
+
+```bash
+git checkout -b feature/improvement
+
+git add .
+
+git commit -m "Improve deep learning project"
+
+git push origin feature/improvement
+```
+
+### Contribution Areas
+
+| Area | Examples |
+|---|---|
+| 🧠 Deep Learning | Additional architectures |
+| 🖼️ Computer Vision | Image preprocessing |
+| ⚡ Optimization | Model performance |
+| 📊 Evaluation | Additional metrics |
+| 🔍 Explainability | Grad-CAM |
+| 🌐 Deployment | Interactive applications |
+| 📘 Documentation | README improvements |
 
 ---
 
 # 📜 License
 
-**This project is intended for educational, research, and experimental purposes.**
+This repository is intended for educational, academic, and experimental purposes.
 
-**If you reuse or extend this project, please provide appropriate attribution to the original work and dataset sources where applicable.**
+No formal open-source license is currently specified.
+
+Please provide appropriate attribution when referencing this project and respect the original dataset's terms of use.
+
+Contact the author regarding permissions for redistribution or reuse of project materials.
+
+---
+
+# ⚠️ Responsible Use Disclaimer
+
+Facial emotion classification is an experimental computer vision task.
+
+Predicted facial expressions should not be interpreted as definitive evidence of a person's actual emotional state, intentions, personality, or psychological condition.
+
+This project is intended for educational and research purposes, not for psychological diagnosis, employment decisions, surveillance, or other high-stakes individual assessments.
+
+---
+
+# 👨‍💻 About the Author
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Researcher-Shahid%20Azam-0072FF?style=for-the-badge&logo=github&logoColor=white">
+</p>
+
+<h2 align="center">Shahid Azam</h2>
+
+<h3 align="center">
+Computer Science Researcher<br>
+Artificial Intelligence | Machine Learning | Deep Learning
+</h3>
+
+I am Shahid Azam, a Computer Science researcher with an academic specialization in Artificial Intelligence.
+
+My interests include developing intelligent systems, exploring deep learning architectures, and investigating practical applications of Artificial Intelligence and Computer Vision.
+
+### 🎓 Academic Background
+
+- MS Computer Science.
+- Specialization in Artificial Intelligence.
+- Institute of Management Sciences, Peshawar, Pakistan.
+
+### 🔬 Research Interests
+
+- Artificial Intelligence.
+- Machine Learning.
+- Deep Learning.
+- Computer Vision.
+- Natural Language Processing.
+- Large Language Models.
+- Retrieval-Augmented Generation.
+- Explainable Artificial Intelligence.
+
+---
+
+# 🔗 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/shahidazam2020-oss">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
+<a href="https://www.researchgate.net/profile/Shahid-Azam-5">
+<img src="https://img.shields.io/badge/ResearchGate-Research-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white">
+</a>
+
+<a href="https://orcid.org/0009-0001-6825-8863">
+<img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white">
+</a>
+
+<a href="https://t.me/shahiduoch">
+<img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
+</a>
+
+</p>
+
+---
+
+# ⭐ Support This Project
+
+If you find this project useful:
+
+- ⭐ Star this repository.
+- 🍴 Fork and explore the project.
+- 🧠 Experiment with deep learning.
+- 💡 Suggest improvements.
+- 🤝 Contribute to development.
+- 🔗 Share with the AI and Computer Vision community.
+
+Your support and feedback are appreciated!
 
 ---
 
 <p align="center">
 
-### 🧠 From Facial Images → Deep Learning → Emotion Intelligence
+### 🧠 From Facial Images to Deep Learning Intelligence
 
-**Built with Python, TensorFlow & Computer Vision**
+### 👁️ Computer Vision • Neural Networks • Artificial Intelligence
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,50:243B55,100:141E30&height=140&section=footer" width="100%">
+
+**Developed by Shahid Azam**
+
+**Built with ❤️ using Python, TensorFlow and Deep Learning**
 
 </p>
+```
 
----
-# ⭐ Support
+**How to use:** Open your GitHub repository → `README.md` → Edit (pencil icon) → Select all old content → Paste the complete code → Commit changes.
 
-**If you find this repository useful for learning Machine Learning, consider giving it a ⭐.**
-
-**Your feedback, suggestions, and contributions are welcome.**
-
----
-
-<p align="center">
-  <b>🧠 Learn Machine Learning • 💻 Build Models • 📊 Analyze Data • 🚀 Create Projects</b>
-</p>
-
-<p align="center">
-  Made with ❤️ for learning, experimentation, and continuous improvement.
-</p>
+The entire README is in one block, ready to copy and paste.
